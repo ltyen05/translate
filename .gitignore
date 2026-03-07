@@ -10,8 +10,10 @@ venv/
 env/
 
 # Training artifacts
-checkpoints/
-dataset/
+checkpoints/*
+dataset/*
+!dataset/.gitkeep
+!checkpoints/.gitkeep
 *.pt
 *.pth
 
