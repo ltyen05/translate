@@ -1,0 +1,11 @@
+torch
+numpy
+spacy
+matplotlib
+pyvi
+pyyaml
+tqdm
+pandas
+streamlit
+scikit-learn
+sentencepiece

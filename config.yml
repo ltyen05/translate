@@ -1,0 +1,55 @@
+path:
+  train:
+    src: "dataset/IWSLT15_en-vi/train.en.txt"
+    tgt: "dataset/IWSLT15_en-vi/train.vi.txt"
+
+  valid:
+    src: "dataset/IWSLT15_en-vi/tst2012.en.txt"
+    tgt: "dataset/IWSLT15_en-vi/tst2012.vi.txt"
+
+  test:
+    src: "dataset/IWSLT15_en-vi/tst2013.en.txt"
+    tgt: "dataset/IWSLT15_en-vi/tst2013.vi.txt"
+
+
+checkpoint:
+  dir: "checkpoints"
+  vocab:
+    src: "dataset/IWSLT15_en-vi/vocab.en.txt"
+    tgt: "dataset/IWSLT15_en-vi/vocab.vi.txt"
+  best: "best_model.pt"
+  last: "last_model.pt"
+  results: "results.csv"
+
+  dataloaders: "dataloaders.pt"
+
+
+# vocabulary
+min_freq: 2
+vocab_size: null
+
+
+# training
+batch_size: 32
+total_epoch: 1
+
+clip: 1.0
+
+
+# Transformer model
+d_model: 256
+max_len: 256
+
+ffn_hidden: 512
+n_heads: 8
+n_layers: 3
+
+drop_prob: 0.1
+
+
+# optimizer
+init_lr: !!float 5e-4
+
+
+# decoding
+beam_size: 3
